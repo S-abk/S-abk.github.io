@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shuaib A. Olanrewaju | Robotics</title>
+    <meta
+      name="description"
+      content="Shuaib A. Olanrewaju builds robot software end to end: robot learning, manipulation, mobile robots and simulation, tested on real hardware at Florida Atlantic University."
+    />
+    <meta property="og:title" content="Shuaib A. Olanrewaju | Robotics" />
+    <meta
+      property="og:description"
+      content="Robot software built end to end and tested on real hardware: robot learning, manipulation, mobile robots and simulation."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://s-abk.github.io/" />
+    <meta property="og:image" content="https://s-abk.github.io/media/seaweed-harvest-poster.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="A robot arm lifting a clump of seaweed out of a tank with a rake." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://s-abk.github.io/" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shuaib A. Olanrewaju",
+        "url": "https://s-abk.github.io/",
+        "jobTitle": "Robotics Research Assistant",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Florida Atlantic University" },
+        "email": "mailto:lanreshuaib@gmail.com",
+        "sameAs": ["https://github.com/S-abk"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="#top">Shuaib<span>&nbsp;A. Olanrewaju</span></a>
+        <nav class="site-nav" aria-label="Sections">
+          <ul role="list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#publications">Papers</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div>
+            <p class="label">Robotics research assistant, M.S. Computer Science, Florida Atlantic University</p>
+            <h1>I build robot software end&nbsp;to&nbsp;end, from drivers to learned&nbsp;policies.</h1>
+            <p class="hero__lead">
+              I'm Shuaib Olanrewaju. I work on robot learning with vision-language-action models and build the
+              ROS 2 software under it: teleoperation, data pipelines, drivers and simulation. I judge the result
+              by what happens on the real robot.
+            </p>
+            <p class="hero__status">
+              <span class="label">Availability</span>
+              <span
+                >Seeking a Summer 2027 internship in robotics or embodied AI. M.S. expected December 2027, then
+                open to full-time roles.</span
+              >
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="mailto:lanreshuaib@gmail.com">Email me</a>
+              <a class="link-plain" href="https://github.com/S-abk" target="_blank" rel="noopener noreferrer"
+                >GitHub: S-abk</a
+              >
+            </div>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt class="label">Robot learning</dt>
+              <dd>
+                VR teleoperation data collection, fine-tuning vision-language-action models (&pi;0.5, LeRobot)
+                and on-robot evaluation
+              </dd>
+            </div>
+            <div>
+              <dt class="label">Manipulation</dt>
+              <dd>VR teleoperation, MoveIt 2 servoing and vision-guided grasping on xArm 6 and Kinova Gen3 Lite</dd>
+            </div>
+            <div>
+              <dt class="label">Mobile robots</dt>
+              <dd>ROS 2 drivers, hardware integration and bring-up on wheeled bases (Ranger Mini V3, TurtleBot 4)</dd>
+            </div>
+            <div>
+              <dt class="label">Simulation</dt>
+              <dd>Robot models in Isaac Sim and Gazebo, bridged to ROS 2 and MoveIt</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="work-title">Selected work</h2>
+          </div>
+
+          <!-- Project 1 -->
+          <article class="project" id="seaweed">
+            <div class="project__head">
+              <div>
+                <p class="project__index">Robot learning</p>
+                <h3>Teaching an arm to harvest seaweed from a tank</h3>
+                <p class="project__meta">
+                  xArm 6 / &pi;0.5 / LoRA / LeRobot / ROS 2 / Meta Quest<br />
+                  First-author paper at ICTAI 2026, with B. Ouyang, P. Wills and M. Wei
+                </p>
+              </div>
+              <div class="project__summary">
+                <p>
+                  Aquaculture farms grow seaweed in open tanks and have to skim it often. Seaweed floats, changes
+                  shape and drifts, and the water surface bends and reflects light, so it is much harder for a
+                  robot than picking up a box from a table.
+                </p>
+                <p>
+                  I built the VR teleoperation and recording pipeline for an xArm 6, fine-tuned the open-weights
+                  &pi;0.5 vision-language-action model on 98 demonstrations with LoRA, and evaluated it on the
+                  real arm in 110 trials across 10 conditions to find where it holds up and where it breaks.
+                </p>
+              </div>
+            </div>
+
+            <figure class="media">
+              <video
+                class="media__video"
+                controls
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="media/seaweed-harvest-poster.jpg"
+                width="1280"
+                height="720"
+                aria-label="Video: the robot arm rakes seaweed out of a tank three times without human control."
+              >
+                <source src="media/seaweed-harvest.mp4" type="video/mp4" />
+              </video>
+              <figcaption>
+                The fine-tuned &pi;0.5 policy harvesting seaweed on its own, at real-time speed (1 min, no sound).
+                The first two harvests are under nominal conditions. The last is in the opaque holdout tub, one
+                of the harder conditions (3 of 10 successes).
+              </figcaption>
+            </figure>
+
+            <ol class="flow" role="list" style="--steps: 4">
+              <li class="flow__step">
+                <span class="flow__tag">01</span>
+                <h4>Collect</h4>
+                <p>
+                  Meta Quest controllers teleoperate the arm at 20 Hz while overhead and wrist cameras record at
+                  30 Hz.
+                </p>
+              </li>
+              <li class="flow__step">
+                <span class="flow__tag">02</span>
+                <h4>Build the dataset</h4>
+                <p>98 demonstrations converted from rosbags to a LeRobot dataset.</p>
+              </li>
+              <li class="flow__step">
+                <span class="flow__tag">03</span>
+                <h4>Fine-tune</h4>
+                <p>&pi;0.5, an open-weights vision-language-action model, fine-tuned with rank-32 LoRA.</p>
+              </li>
+              <li class="flow__step">
+                <span class="flow__tag">04</span>
+                <h4>Deploy and evaluate</h4>
+                <p>
+                  The policy runs on the arm at 20 Hz with latency compensation, and every trial is scored
+                  against a fixed success criterion.
+                </p>
+              </li>
+            </ol>
+
+            <div class="results">
+              <div class="results__text">
+                <h4 class="subhead">110 trials on the robot</h4>
+                <dl class="tally">
+                  <div>
+                    <dt>13 / 20</dt>
+                    <dd>Nominal conditions</dd>
+                  </div>
+                  <div>
+                    <dt>35 / 50</dt>
+                    <dd>Five moderate changes: seaweed density, lighting, tank pose and turbulence</dd>
+                  </div>
+                  <div>
+                    <dt>10 / 40</dt>
+                    <dd>Four larger shifts: an unseen tub, a bigger pose offset, a moved camera and glare</dd>
+                  </div>
+                </dl>
+                <p class="note">
+                  With 10 trials per condition, a difference of one or two successes is within noise. The clear
+                  signal is the drop under the larger shifts, with glare or partial occlusion the hardest case.
+                  Group totals are my summary of the per-condition results.
+                </p>
+              </div>
+              <div>
+                <table class="bars">
+                  <caption>
+                    Successful trials by condition. Success: the rake comes up at least 40% full and holds the
+                    seaweed above the water for at least 1 s.
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Condition</th>
+                      <th scope="col">Successes</th>
+                      <th scope="col"><span class="sr-only">Count</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="is-baseline">
+                      <th scope="row">Nominal</th>
+                      <td><span class="bar" style="--v: 65"></span></td>
+                      <td class="num">13/20</td>
+                    </tr>
+                    <tr class="group">
+                      <th scope="colgroup" colspan="3">Moderate changes</th>
+                    </tr>
+                    <tr>
+                      <th scope="row">Seaweed density +50%</th>
+                      <td><span class="bar" style="--v: 80"></span></td>
+                      <td class="num">8/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Tank pose offset &plusmn;10&deg;</th>
+                      <td><span class="bar" style="--v: 70"></span></td>
+                      <td class="num">7/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Seaweed density &minus;50%</th>
+                      <td><span class="bar" style="--v: 70"></span></td>
+                      <td class="num">7/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Dim lighting</th>
+                      <td><span class="bar" style="--v: 70"></span></td>
+                      <td class="num">7/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Water turbulence</th>
+                      <td><span class="bar" style="--v: 60"></span></td>
+                      <td class="num">6/10</td>
+                    </tr>
+                    <tr class="group">
+                      <th scope="colgroup" colspan="3">Transfer and severe shifts</th>
+                    </tr>
+                    <tr>
+                      <th scope="row">Opaque holdout tub</th>
+                      <td><span class="bar" style="--v: 30"></span></td>
+                      <td class="num">3/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Tank pose offset &plusmn;20&deg;</th>
+                      <td><span class="bar" style="--v: 30"></span></td>
+                      <td class="num">3/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Camera shift 10 cm</th>
+                      <td><span class="bar" style="--v: 30"></span></td>
+                      <td class="num">3/10</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Glare or partial occlusion</th>
+                      <td><span class="bar" style="--v: 10"></span></td>
+                      <td class="num">1/10</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="why">
+              <h4 class="subhead">Why it breaks under glare and camera shifts</h4>
+              <div>
+                <p>
+                  Both cases change what the cameras see, not what the task requires. The policy acts on image
+                  features learned from one camera setup and one range of lighting, so a moved camera or a
+                  washed-out image puts it outside its training data even though the tank and the seaweed are
+                  the same.
+                </p>
+                <p>
+                  Published robustness studies report the same pattern. In
+                  <a href="https://arxiv.org/abs/2510.13626" target="_blank" rel="noopener noreferrer">LIBERO-Plus</a>,
+                  vision-language-action models that score about 95% fall below 30% under modest perturbations,
+                  with camera viewpoint among the worst, and
+                  <a href="https://arxiv.org/abs/2603.05868" target="_blank" rel="noopener noreferrer">AnyCamVLA</a>
+                  measures &pi;0.5 falling from 92% to 40% as camera variation grows. Uniform lighting changes
+                  are tolerated better, which fits the 7 of 10 in dim light here. Glare is different: it
+                  saturates part of the image and hides the seaweed. A common remedy is to collect demonstrations
+                  with varied camera poses and lighting.
+                </p>
+              </div>
+            </div>
+
+            <details class="notes">
+              <summary>More detail</summary>
+              <ul>
+                <li>The arm carries a rake tool for gathering the seaweed.</li>
+                <li>Teleoperation uses Meta Quest 2 and 3 controller poses.</li>
+                <li>The dataset holds 29.6k synchronized state and action steps.</li>
+                <li>LoRA adapters sit on the attention projections.</li>
+                <li>Inference uses a 50-step action horizon.</li>
+              </ul>
+            </details>
+
+            <p class="project__links">
+              <a href="https://doi.org/10.1109/ICTAI70596.2026.00245" target="_blank" rel="noopener noreferrer"
+                >Read the paper (ICTAI 2026)</a
+              >
+            </p>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project" id="mobile">
+            <div class="project__head">
+              <div>
+                <p class="project__index">Mobile manipulation</p>
+                <h3>A mobile manipulator: teleoperation, driver and simulation</h3>
+                <p class="project__meta">
+                  Ranger Mini V3 / xArm 6 / ROS 2 / MoveIt Servo / Meta Quest 3 / Isaac Sim / C++ / Python
+                </p>
+              </div>
+              <div class="project__summary">
+                <p>
+                  A Ranger Mini V3 mobile base carrying an xArm 6 arm. I work on three layers of its software:
+                  the teleoperation stack used to record demonstrations, the base driver and the simulation
+                  model.
+                </p>
+              </div>
+            </div>
+
+            <div class="trio">
+              <section>
+                <p class="flow__tag">Teleoperation</p>
+                <h4>VR teleoperation and recording</h4>
+                <p>
+                  A ROS 2 stack driven from a Meta Quest 3 over WebXR: clutch-relative pose mapping, a damped
+                  least-squares solver feeding MoveIt Servo at 50 Hz, and a safety gate that releases control on
+                  stale input. Used to record demonstrations on the real robot.
+                </p>
+                <a href="https://github.com/S-abk/ranger_xarm_teleop" target="_blank" rel="noopener noreferrer"
+                  >Code: ranger_xarm_teleop</a
+                >
+              </section>
+              <section>
+                <p class="flow__tag">Driver</p>
+                <h4>Steering correction</h4>
+                <p>
+                  Corrected the C++ driver's steering calculation to use the inner wheel angle. Curvature error
+                  fell from 15&ndash;16% to at most 4% in physical tests on 1 m radius arcs at 0.05 and 0.10
+                  m/s.
+                </p>
+                <a href="https://github.com/S-abk/ranger_ros2/pull/3" target="_blank" rel="noopener noreferrer"
+                  >Pull request: ranger_ros2</a
+                >
+              </section>
+              <section>
+                <p class="flow__tag">Simulation</p>
+                <h4>Isaac Sim model</h4>
+                <p>
+                  Converted the robot model from Xacro to USD for NVIDIA Isaac Sim and connected simulated
+                  joints and sensors to ROS 2. It passes a 16-check smoke test of sensors, base motion and
+                  MoveIt planning.
+                </p>
+                <a
+                  href="https://github.com/S-abk/ranger_xarm_ws/tree/main/src/ranger_xarm_isaac"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Code: ranger_xarm_isaac</a
+                >
+              </section>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project" id="kinova">
+            <div class="project__head">
+              <div>
+                <p class="project__index">Perception and manipulation</p>
+                <h3>Vision-guided grasping and text-prompted button pressing</h3>
+                <p class="project__meta">
+                  Kinova Gen3 Lite / Intel RealSense / OpenCV / SAM 2 / OpenCLIP / Kortex API
+                </p>
+              </div>
+              <div class="project__summary">
+                <p>
+                  With an Intel RealSense depth camera, I gave a Kinova Gen3 Lite two skills: grasping objects
+                  localized from ArUco markers, and pressing a button found from a text prompt. Both ran on the
+                  physical arm through the Kortex API.
+                </p>
+              </div>
+            </div>
+
+            <figure class="media">
+              <div class="media__grid">
+                <img
+                  src="media/kinova-setup.jpg"
+                  alt="A RealSense depth camera on a tripod facing a table with tagged pots and a Kinova Gen3 Lite arm."
+                  width="1000"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="media/kinova-markers.jpg"
+                  alt="Three pots, each with an ArUco marker, with the arm's gripper above them."
+                  width="1000"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="media/kinova-grasp.jpg"
+                  alt="The gripper holding a 3D-printed object that carries an ArUco marker."
+                  width="1000"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>
+                The workspace seen from behind the RealSense camera, pots tagged with ArUco markers, and the
+                gripper holding a tagged object.
+              </figcaption>
+            </figure>
+
+            <div class="lanes">
+              <div>
+                <p class="lane__title">Grasping</p>
+                <ol class="flow" role="list" style="--steps: 4">
+                  <li class="flow__step">
+                    <span class="flow__tag">01</span>
+                    <h4>Detect</h4>
+                    <p>ArUco markers are detected in the color image with OpenCV.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">02</span>
+                    <h4>Transform</h4>
+                    <p>The marker pose is transformed from the camera frame to the robot base frame.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">03</span>
+                    <h4>Fuse</h4>
+                    <p>A Kalman filter fuses marker and depth measurements into a stable grasp target.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">04</span>
+                    <h4>Grasp</h4>
+                    <p>The arm approaches, grasps and lifts.</p>
+                  </li>
+                </ol>
+              </div>
+              <div>
+                <p class="lane__title">Text-prompted button pressing</p>
+                <ol class="flow" role="list" style="--steps: 4">
+                  <li class="flow__step">
+                    <span class="flow__tag">01</span>
+                    <h4>Segment</h4>
+                    <p>SAM 2 segments the image into candidate regions.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">02</span>
+                    <h4>Score</h4>
+                    <p>OpenCLIP scores each segment against the text prompt.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">03</span>
+                    <h4>Locate</h4>
+                    <p>RealSense depth at the chosen segment gives a 3D press target.</p>
+                  </li>
+                  <li class="flow__step">
+                    <span class="flow__tag">04</span>
+                    <h4>Press</h4>
+                    <p>The arm moves to the target and presses.</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="band" id="more" aria-labelledby="more-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="more-title">More work</h2>
+          </div>
+          <ul class="rows rows--wide" role="list">
+            <li>
+              <p class="what">
+                <a href="https://openreview.net/forum?id=Q0Q7YnDj0j" target="_blank" rel="noopener noreferrer"
+                  >VLM-assisted indoor navigation</a
+                >
+              </p>
+              <p class="detail">
+                Co-authored a CVPR 2026 workshop paper. I integrated object detection, localization and the
+                robot hardware in ROS 2.
+              </p>
+              <figure class="strip">
+                <div
+                  class="strip__frames"
+                  role="img"
+                  aria-label="Four frames: a mobile robot with an arm stops at a closed door, presses a button on the wall, faces the now open door, and is then outside the building."
+                >
+                  <img src="media/navigation-1.png" alt="" width="164" height="123" loading="lazy" decoding="async" />
+                  <img src="media/navigation-2.png" alt="" width="164" height="123" loading="lazy" decoding="async" />
+                  <img src="media/navigation-3.png" alt="" width="164" height="123" loading="lazy" decoding="async" />
+                  <img src="media/navigation-4.png" alt="" width="164" height="123" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>
+                  Frames from the paper's experiment, in order: the robot stops at a closed door, presses the wall
+                  button that opens it and drives out through the open door.
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <p class="what">
+                <a href="https://github.com/S-abk/quest_ros2_bridge" target="_blank" rel="noopener noreferrer"
+                  >Meta Quest to ROS 2 bridge</a
+                >
+              </p>
+              <p class="detail">
+                A bidirectional bridge between a Meta Quest headset and ROS 2 over WebSocket and OpenXR.
+              </p>
+            </li>
+            <li>
+              <p class="what">
+                <a href="https://github.com/S-abk/Turtlebot" target="_blank" rel="noopener noreferrer"
+                  >TurtleBot 4 gesture control</a
+                >
+              </p>
+              <p class="detail">
+                A ROS 2 Humble node maps MediaPipe hand gestures from a webcam to <code>/cmd_vel</code> on a
+                physical TurtleBot 4.
+              </p>
+            </li>
+            <li>
+              <p class="what">
+                <a
+                  href="https://github.com/S-abk/turtlebot4-pc-autoinstall"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Unattended setup for TurtleBot 4 lab PCs</a
+                >
+              </p>
+              <p class="detail">
+                A bootable USB that installs Ubuntu 22.04, ROS 2 Humble and the TurtleBot 4 desktop tools
+                without anyone at the keyboard.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" id="publications" aria-labelledby="pub-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="pub-title">Papers and talks</h2>
+          </div>
+          <ul class="rows" role="list">
+            <li>
+              <span class="label">ICTAI 2026<br />Short paper</span>
+              <div>
+                <p class="what">
+                  <a href="https://doi.org/10.1109/ICTAI70596.2026.00245" target="_blank" rel="noopener noreferrer"
+                    >Autonomous Manipulation System for Seaweed Harvesting in Tank Aquaculture</a
+                  >
+                </p>
+                <p class="detail">First author. I presented the talk at the conference.</p>
+              </div>
+            </li>
+            <li>
+              <span class="label">CVPR 2026 workshop<br />Poster</span>
+              <div>
+                <p class="what">
+                  <a href="https://openreview.net/forum?id=Q0Q7YnDj0j" target="_blank" rel="noopener noreferrer"
+                    >Unblocking the Path: VLM-Assisted Robot Navigation in Indoor Environments</a
+                  >
+                </p>
+                <p class="detail">Co-author. Workshop on Deployment of Foundation Models for Embodied AI.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band" id="about" aria-labelledby="about-title" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="about-title">About</h2>
+          </div>
+          <p class="about__bio">
+            I studied computer science with a minor in artificial intelligence at Florida Atlantic University.
+            I'm now in the master's program there and work as a robotics research assistant.
+          </p>
+          <div class="two-col">
+            <div>
+              <h3 class="subhead">Education</h3>
+              <dl class="rows">
+                <div>
+                  <dt class="label">Expected Dec 2027</dt>
+                  <dd>
+                    <p class="what">M.S. in Computer Science</p>
+                    <p class="detail">Florida Atlantic University</p>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="label">May 2025</dt>
+                  <dd>
+                    <p class="what">B.S. in Computer Science, Minor in Artificial Intelligence</p>
+                    <p class="detail">Florida Atlantic University</p>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div>
+              <h3 class="subhead">Tools</h3>
+              <dl class="rows">
+                <div>
+                  <dt class="label">Robots</dt>
+                  <dd class="detail">
+                    xArm 6, Ranger Mini V3, Kinova Gen3 Lite, TurtleBot 4, Intel RealSense, Meta Quest 2 and 3
+                  </dd>
+                </div>
+                <div>
+                  <dt class="label">Robotics software</dt>
+                  <dd class="detail">ROS 2, MoveIt 2, Isaac Sim, Gazebo, OpenCV</dd>
+                </div>
+                <div>
+                  <dt class="label">Machine learning</dt>
+                  <dd class="detail">PyTorch, LeRobot, LoRA fine-tuning, OpenCLIP, SAM 2</dd>
+                </div>
+                <div>
+                  <dt class="label">Languages</dt>
+                  <dd class="detail">C++, Python, C, Bash, MATLAB</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="label">Contact</p>
+          <h2 id="contact-title">Get in touch</h2>
+          <p class="contact__note">
+            I'm seeking a Summer 2027 internship in robotics or embodied AI, and full-time roles after I
+            graduate in December 2027.
+          </p>
+          <p class="contact__links">
+            <a href="mailto:lanreshuaib@gmail.com">lanreshuaib@gmail.com</a>
+            <a href="https://github.com/S-abk" target="_blank" rel="noopener noreferrer">github.com/S-abk</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">Shuaib A. Olanrewaju, Boca Raton, Florida</div>
+    </footer>
+
+  </body>
+</html>
